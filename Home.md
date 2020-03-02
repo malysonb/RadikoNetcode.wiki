@@ -1,4 +1,4 @@
-# Welcome to the RadikoMultiplayer wiki!
+# Welcome to the Radiko Multiplayer wiki!
 
 Radiko Multiplayer is a free framework made to be easy to understand the basic of multiplayer games.
 
