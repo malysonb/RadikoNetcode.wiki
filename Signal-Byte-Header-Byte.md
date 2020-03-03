@@ -1,4 +1,6 @@
-Header bytes table:
+The header byte is a 8 bit signal to treat better the messages your client or server will be receiving.
+
+## Header byte table:
 
 <table style="width:100%" border="1px">
 <tr>
