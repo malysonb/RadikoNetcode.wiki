@@ -21,7 +21,7 @@ The header byte is a 8 bit signal to treat better the messages your client or se
 <tr>
      <td>CHAT</td>
      <td>2</td>
-     <td>Every byte after that one is treat as a text message</td>
+     <td>Every byte after that one is treat as an ASCII text message</td>
 </tr>
 <tr>
      <td>INPUT</td>
