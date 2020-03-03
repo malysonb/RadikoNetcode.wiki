@@ -41,4 +41,14 @@ Header bytes table:
      <td>6</td>
      <td>Signal to broadcast to everybody to create a local instance</td>
 </tr>
+<tr>
+     <td>HANDSHAKE</td>
+     <td>7</td>
+     <td>Response signal for the client know if it was accepted</td>
+</tr>
+<tr>
+     <td>ALERT</td>
+     <td>8</td>
+     <td>Signal to advise custom things. Be creative!</td>
+</tr>
 </table>
