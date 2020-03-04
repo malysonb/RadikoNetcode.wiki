@@ -1,4 +1,4 @@
-Radiko Multiplayer is a free framework made to be easy to understand the basic of multiplayer games.<br>
+Radiko Netcode is a free framework made to be easy to understand the basic of multiplayer games.<br>
 Feel free to use it in your game.
 
 ## Connecting to the server
