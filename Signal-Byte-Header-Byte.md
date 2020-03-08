@@ -53,4 +53,9 @@ The header byte is a 8 bit signal to treat better the messages your client or se
      <td>8</td>
      <td>Signal to advise custom things. Be creative!</td>
 </tr>
+<tr>
+     <td>ERROR</td>
+     <td>255</td>
+     <td>Tell somebody that it needs to connect to the server first.</td>
+</tr>
 </table>
